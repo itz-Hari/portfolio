@@ -27,8 +27,17 @@ nav{
     align-items:center;
 }
 
-nav h2{
-    color:#38bdf8;
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 180px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
 }
 
 nav ul{
@@ -72,12 +81,14 @@ section{
     display: flex;
     justify-content: center;
 }
-.hero-image img{
+.hero-image img {
     width: 350px;
-    height: 350px;
-    border-radius: 50%;
+    height: 450px;
+    border-radius: 20px;
     object-fit: cover;
-    border: 5px solid #38bdf8;;
+    object-position: center;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);;
 }
 .hero h3{
     color:#38bdf8;
@@ -273,15 +284,20 @@ nav ul{
     justify-content:center;
 }
 
+.logo img {
+    width: 155px;
+    height: 55px;
+}
+
 .hero{
     padding-top: 200px;
     flex-direction:column-reverse;
     text-align:center;
 }
 
-.hero-image img{
-    width:250px;
-    height:250px;
+.hero-image img {
+    width: 250px;
+    height: 320px;
 }
 
 .hero h1{
