@@ -243,6 +243,15 @@ nav h2 {
     background:#1d4ed8;
 }
 
+/* Spacing between projects inside the same card */
+
+.project hr {
+  margin: 22px 0;
+  border: none;
+  border-top: 1px solid #444;
+}
+
+
 #contact{
     text-align:center;
 }
